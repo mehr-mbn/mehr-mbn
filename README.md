@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mehrnaz 👋  
 
-<!--
-**mehr-mbn/mehr-mbn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Azure Cloud & Security Engineer  
 
-Here are some ideas to get you started:
+I build secure, real-world Azure environments focusing on:
+- Sentinel SIEM & KQL detections  
+- AMA + DCR telemetry pipelines  
+- Secure infrastructure (Bastion, Key Vault, private endpoints)  
+- Governance, monitoring, and automation  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔹 Featured Projects
+- **Project-SIEM-Sentinel** – custom detections & automation  
+- **Multi-VM Security Telemetry Pipeline** – centralized Syslog logs  
+- **Secure Azure Infrastructure** – Bastion, Key Vault, private networking  
+- **Azure Governance, Backup & DevOps** – policies, BCDR & CI/CD  
